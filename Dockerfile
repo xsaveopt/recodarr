@@ -1,7 +1,7 @@
-# syntax=docker/dockerfile:1.7
+# syntax=docker/dockerfile:1.29
 
 ARG NODE_VERSION=26
-ARG GO_VERSION=1.26
+ARG GO_VERSION=1.27
 ARG HANDBRAKE_VERSION=1.11.2
 
 FROM node:${NODE_VERSION}-alpine AS web-builder
