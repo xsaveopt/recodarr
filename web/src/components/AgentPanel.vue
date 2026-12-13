@@ -140,9 +140,9 @@ onMounted(load);
       </div>
       <p v-if="agentSlots < serverMaxParallel" class="muted small warn">
         ⚠ The agent only accepts <strong>{{ agentSlots }}</strong> concurrent encode(s) but the
-        server is configured for <strong>{{ serverMaxParallel }}</strong
-        >. Raise <code>RECODARR_AGENT_MAX_PARALLEL</code> on the agent container and restart it to
-        use the full server concurrency.
+        server is configured for <strong>{{ serverMaxParallel }}</strong>. Raise
+        <code>RECODARR_AGENT_MAX_PARALLEL</code> on the agent container and restart it to use the
+        full server concurrency.
       </p>
       <p v-else-if="agentSlots > serverMaxParallel" class="muted small">
         The agent can take up to {{ agentSlots }} encodes at once, but the server only dispatches

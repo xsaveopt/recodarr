@@ -846,18 +846,10 @@ onUnmounted(() => {
                 </dd>
                 <dd v-else-if="debugInfo.qbit.lookup?.found">
                   <div><strong>Found.</strong></div>
-                  <div>
-                    name: <code>{{ debugInfo.qbit.lookup.name }}</code>
-                  </div>
-                  <div>
-                    state: <code>{{ debugInfo.qbit.lookup.state }}</code>
-                  </div>
-                  <div>
-                    category: <code>{{ debugInfo.qbit.lookup.category || "(none)" }}</code>
-                  </div>
-                  <div>
-                    save path: <code>{{ debugInfo.qbit.lookup.savePath }}</code>
-                  </div>
+                  <div>name: <code>{{ debugInfo.qbit.lookup.name }}</code></div>
+                  <div>state: <code>{{ debugInfo.qbit.lookup.state }}</code></div>
+                  <div>category: <code>{{ debugInfo.qbit.lookup.category || "(none)" }}</code></div>
+                  <div>save path: <code>{{ debugInfo.qbit.lookup.savePath }}</code></div>
                   <div>
                     progress:
                     <code>{{ ((debugInfo.qbit.lookup.progress ?? 0) * 100).toFixed(1) }}%</code>
