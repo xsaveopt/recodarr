@@ -24,13 +24,13 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
-    "jsdom": "31.2.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "jsdom": "31.3.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "typescript": "~6.0.3",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitest": "5.1.2",
-    "vue-tsc": "^3.4.1"
+    "vue-tsc": "^3.4.2"
   },
   "packageManager": "pnpm@12.29.0"
 }
