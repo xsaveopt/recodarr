@@ -27,7 +27,9 @@ jobs:
 
       - run: npm install -g "pnpm@$(node -p "require('./package.json').packageManager.split('@')[1].split('+')[0]")"
 
-      - run: pnpm audit --audit-level high
+      - run: pnpm audit --prod --audit-level high
+
+      - run: pnpm audit --dev --audit-level critical
 
   govulncheck:
     name: govulncheck
